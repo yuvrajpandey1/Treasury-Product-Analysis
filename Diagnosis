@@ -1,0 +1,123 @@
+Diagnosis / Clarify Metric Change 
+
+4. Kind of problems (non-exhaustive)
+
+Product Diagnostics : 
+1. Why was Treps interest calculation wrong ? 
+2. Why can't users book more than 1 back dated deals for SDF ? 
+
+New feature / Product : Measure success metrics 
+1. Angular 17 
+2. NPA features for the FIS module.
+
+Recommend new feature launch : 
+1. Based on user behaviour 
+
+Product Improvement : 
+1. Cost of new feature development : 
+2. Is that new feature useful to customers or a new version of the product? 
+3. Is that feature adding value to revenue? 
+4. How to measure features/ product is useful or success rate. 
+
+Type 1 : Product Diagnostics : 
+      Case 1 : MM module Treps Interest rate was computing wrong by system?
+      Framework : CRIED
+C - Clarify : 
+Is interest computation was wrong for only TREPS or other instruments also. 
+Is because TREPS are discounted instruments.
+Are we comparing it with the previous version or existing production ?
+Is the source code as per latest version ?
+
+R - Rule Out : 
+Counting or Mistake in numbers any glitch in products.
+Outliers - is it happening every time or for only a certain rate or face value.
+Bug in a code or SQL query and database issue.
+Has any code changed in recent source code and what code has been changed.
+
+I - Internal : 
+Framework : TROPICS ( T - Time, R - Region, O - Other related, P - Platform, C - Cannibilization, S - Segmentation)  
+Is the Dealer clicking more than once on the compute button or changing Interest Basis?  
+Is it issued in platform specific browsers like CHROME or EDGE browsers ?
+Is the problem due to cache or is the problem occurring in incognito mode?
+Is the interest amount reflecting wrong for only FO users or both FO & BO as well as in reports.
+E - External : 
+Issues with the Dealer System: any antivirus active on the dealer system.
+Changes in requirements.
+
+D - Data : 
+Data issue or maintenance issue.
+Type 2 : Define Metrics to Measure feature / products : 
+
+Case 1 : Dashboard features Currency wise utilization (Pie Chart), Counterparty wise utilization (Bar Chart), Product wise utilization (Line Graph).
+
+New Metrics Creations Steps : 
+Clarify - Why we are launching these features who will be benefited with these features. Does this dashboard get automatically refreshed after each and every deal?
+Business Goal - What’s the business goal behind these features from a Dealer point of view? Does this feature help in revenue generation? 
+Metrics -  To measure success or performance.
+Summarization - North star metrics, L1 & L2 metrics.
+
+Define Metrics (AAAERR) or (A3ER2): 
+Awareness : 
+Are users aware of these features? 
+No of the dealers who revisit the dashboard.
+Acquisition : 
+Product Walk through or Product Demo.
+Approx. amount spent to acquire users (customer acquisition cost).
+Activation : 
+Adoption or number of active users/clients. 
+Engagement : 
+How frequently dealers use this feature. 
+Average time spent by the dealer on the dashboard. 
+Revenue : 
+Increase in the number of clients.
+Sell new features to existing customers as new CRs.
+Retention / Renewal : 
+Renewal of license based on new features or Tech upgrade.
+Revisit the existing client after a new feature/product launch or client that discontinued our previous products.
+
+Guardrail Matrics : 
+Suppose new product features launch but fail to execute actual Client Business Scenarios.
+Not as per expectation only few features are helpful to the client. 
+Product and features not as per expectations guardrail matrics helps to fix.
+Client denied product after demo or product walk through. 
+
+North Star Matrics : 
+After new Products feature what % of people like our product in markets. 
+
+Level 1 Metrics : 
+How this features helping Trader or Dealer to execute their business transactions. Client approach rate to our products and Successfully Go-Live after Demo or product walk through. Help in retention, revenue and Client engagement.
+
+Level 2 Metrics : 
+Its automatic NPA marking, Auto Fund Settlement, IFRS-9  is helping clients in their business growth. 
+Bank Mobile Apps for users
+
+Clarify - Why, Who, What, How 
+Why we need bank applications - convenience to users, no need to visit branches for basic work.
+What features are available in apps - everything that is available on the web.
+Who can use - any existing bank users or customers.
+How do we authenticate bank users - using all RBI regulated methods.
+
+Business Goals : users persona & goals
+Saving account holders customers. User for convenience purpose.
+Corporate Banking & Investment Banking. User for higher return or make money by investment. Easy settlement and easy loans for business purposes based on cash flows.  
+
+Define Metrics : 
+NSM - Monthly Active User (Opened app at least once a month).
+NSM - Total amount of transactions through the app in a month.
+NSM - Total number of transactions in a month (count).
+
+L1 Metrics : 
+Awareness - Percentage of app users amongst all the customers. Total number of downloads. Percentage of app users Male vs Female, Urban vs Rural, different age group.
+Acquisition - Customer Acquisition Cost (CAC), Adds Call & Campaign.
+Adoption - Number of users who made at least one transaction through apps. Which customer is using more Urban vs Rural, Male vs Female, Android vs IOS.
+Engagement - Percentage of customers using bank UPI features.
+Retention - Customer Churn Rate ( User not open the apps in a Quarter).
+Revenue & Profits - Percentage of Monetary value transacted through the apps.
+
+Guardrails Metrics : 
+Percentage of / Number of fake transactions. Turn Around Time. Percentage of app crashes during transactions. Extremely bad situations.
+NPS score. 
+
+Competitive Price Analysis : Identify the cost of other Treasury Product available in the market and compare with our price or analysis of price of others products with our product. It can also be an analysis of competitors' price and features available in Treasury markets. 
+
+
